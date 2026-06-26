@@ -225,9 +225,9 @@ If you found this project useful,
 
 ## 📬 Connect With Me
 
-**GitHub:** https://github.com/yourusername
+**GitHub:** https://github.com/Riyanshu-07
 
-**LinkedIn:** https://linkedin.com/in/yourusername
+**LinkedIn:** https://www.linkedin.com/in/riyanshu-kandwal-555433309
 
 ---
 
